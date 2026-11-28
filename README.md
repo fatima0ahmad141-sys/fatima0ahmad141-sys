@@ -6,15 +6,16 @@
 ---
 
 ## Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,python,postgres,aws,wordpress,figma,git,github,vscode,postman,linux,bootstrap,tailwind,md)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,python,wordpress,figma,git,github,vscode)](https://skillicons.dev)
 
 ### Technologies & Tools
 
-- **Quality Assurance & Testing:** Manual Software Testing, Functional & Regression Testing, Bug Reporting, Sprint Task Management (Jira), API Testing (Postman)
-- **Cloud Architecture & Infrastructure:** Huawei Cloud (ECS, RDS, OBS, VPC, EIP, ELB, Cloud Firewall, Organizations), AWS Hybrid Cloud Concepts, Cost Modeling & Exit/Migration Planning
-- **Frontend & Web Development:** HTML5, CSS3, JavaScript, Responsive Design, WordPress (Avada Theme & Gutenberg Block Editor)
-- **Databases & Scripting:** PostgreSQL, Python, SQL Basics
-- **Version Control, Design & Productivity:** Git, GitHub, VS Code, Figma, Microsoft Excel, AI Chatbot Configuration (neom.ai)
+- Manual QA Testing & Bug Reporting (Jira)
+- Huawei Cloud Architecture (ECS, RDS, OBS, VPC, EIP)
+- HTML5, CSS3 & JavaScript
+- WordPress (Avada Theme & Gutenberg)
+- Git, GitHub & Figma
+
 ---
 
 ## Featured Projects
